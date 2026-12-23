@@ -5,7 +5,7 @@
     "nov_dec": 0.1262
   },
   "portfolios": {
-    "SOLO_BTC_ZDRIFT_1X": {
+    "MesoSig-MPC_1x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
@@ -86,7 +86,7 @@
         }
       }
     },
-    "SOLO_14COIN_XS_CARRY_MOM_1X": {
+    "XS-CarryMom-MN_1x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
@@ -167,7 +167,7 @@
         }
       }
     },
-    "SOLO_14COIN_XS_CARRY_MOM_2X": {
+    "XS-CarryMom-MN_2x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
@@ -248,7 +248,7 @@
         }
       }
     },
-    "PORTFOLIO_50_BTC_50_XS1X": {
+    "OrthoCrypto-50_50_1x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
@@ -329,7 +329,7 @@
         }
       }
     },
-    "PORTFOLIO_50_BTC_50_XS2X": {
+    "OrthoCrypto-50_50_2x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
@@ -410,7 +410,7 @@
         }
       }
     },
-    "PORTFOLIO_60_BTC_40_XS2X": {
+    "OrthoCrypto-60_40_2x": {
       "5_57y": {
         "n_bars_4h": 12240,
         "years": 5.59,
