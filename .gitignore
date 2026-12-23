@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Data, Large Binaries & Research Artifacts
+data/
+artifacts/
+*.parquet
+*.feather
+*.h5
+*.pkl
+*.pt
+*.pth
+*.pdf
+catboost_info/
+
+# Environment & Secrets (NEVER commit credentials!)
+.env
+.env.*
+*.pem
+*.key
+*.secret
+
+# OS / IDE Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

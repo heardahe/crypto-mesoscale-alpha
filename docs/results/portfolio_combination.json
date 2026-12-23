@@ -1,0 +1,495 @@
+{
+  "correlations": {
+    "5_57y": 0.0239,
+    "2_00y": 0.0239,
+    "nov_dec": 0.1262
+  },
+  "portfolios": {
+    "SOLO_BTC_ZDRIFT_1X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 1323.68,
+        "cagr_pct": 60.83,
+        "sharpe": 1.666,
+        "sortino": 2.608,
+        "ann_vol_pct": 31.48,
+        "mdd_pct": 25.22,
+        "calmar": 2.41,
+        "max_underwater_days": 323.8,
+        "corr_btc": 0.054,
+        "beta_btc": 0.031
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 107.96,
+        "cagr_pct": 44.21,
+        "sharpe": 1.646,
+        "sortino": 2.562,
+        "ann_vol_pct": 23.99,
+        "mdd_pct": 17.21,
+        "calmar": 2.57,
+        "max_underwater_days": 174.7,
+        "corr_btc": 0.075,
+        "beta_btc": 0.041
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -1.96,
+        "cagr_pct": -13.23,
+        "sharpe": -0.779,
+        "sortino": -0.966,
+        "ann_vol_pct": 16.47,
+        "mdd_pct": 6.48,
+        "calmar": -2.04,
+        "max_underwater_days": 29.7,
+        "corr_btc": 0.129,
+        "beta_btc": 0.031
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 183.45,
+          "sharpe": 2.949,
+          "mdd_pct": 25.22
+        },
+        "2022_Bear_64pct": {
+          "return_pct": -5.83,
+          "sharpe": -0.109,
+          "mdd_pct": 23.75
+        },
+        "2023_Bull": {
+          "return_pct": 78.63,
+          "sharpe": 2.274,
+          "mdd_pct": 15.03
+        },
+        "2024_Bull": {
+          "return_pct": 74.66,
+          "sharpe": 1.804,
+          "mdd_pct": 24.04
+        },
+        "2025_Chop": {
+          "return_pct": 31.93,
+          "sharpe": 1.427,
+          "mdd_pct": 17.21
+        },
+        "2026_Jan_Oct": {
+          "return_pct": 29.57,
+          "sharpe": 1.323,
+          "mdd_pct": 15.14
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -1.96,
+          "sharpe": -0.775,
+          "mdd_pct": 6.48
+        }
+      }
+    },
+    "SOLO_14COIN_XS_CARRY_MOM_1X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 143.08,
+        "cagr_pct": 17.22,
+        "sharpe": 1.083,
+        "sortino": 1.631,
+        "ann_vol_pct": 15.82,
+        "mdd_pct": 20.65,
+        "calmar": 0.83,
+        "max_underwater_days": 431.5,
+        "corr_btc": -0.004,
+        "beta_btc": -0.001
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 20.34,
+        "cagr_pct": 9.7,
+        "sharpe": 0.766,
+        "sortino": 1.102,
+        "ann_vol_pct": 13.22,
+        "mdd_pct": 13.46,
+        "calmar": 0.72,
+        "max_underwater_days": 245.0,
+        "corr_btc": -0.018,
+        "beta_btc": -0.006
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -0.85,
+        "cagr_pct": -5.92,
+        "sharpe": -0.507,
+        "sortino": -0.701,
+        "ann_vol_pct": 10.88,
+        "mdd_pct": 3.23,
+        "calmar": -1.83,
+        "max_underwater_days": 32.7,
+        "corr_btc": -0.031,
+        "beta_btc": -0.005
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 70.74,
+          "sharpe": 2.847,
+          "mdd_pct": 14.15
+        },
+        "2022_Bear_64pct": {
+          "return_pct": 11.4,
+          "sharpe": 0.801,
+          "mdd_pct": 8.88
+        },
+        "2023_Bull": {
+          "return_pct": 4.74,
+          "sharpe": 0.438,
+          "mdd_pct": 20.65
+        },
+        "2024_Bull": {
+          "return_pct": 8.25,
+          "sharpe": 0.587,
+          "mdd_pct": 13.49
+        },
+        "2025_Chop": {
+          "return_pct": 16.5,
+          "sharpe": 1.21,
+          "mdd_pct": 8.22
+        },
+        "2026_Jan_Oct": {
+          "return_pct": -3.23,
+          "sharpe": -0.323,
+          "mdd_pct": 13.46
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -0.88,
+          "sharpe": -0.524,
+          "mdd_pct": 3.23
+        }
+      }
+    },
+    "SOLO_14COIN_XS_CARRY_MOM_2X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 414.56,
+        "cagr_pct": 34.06,
+        "sharpe": 1.095,
+        "sortino": 1.644,
+        "ann_vol_pct": 31.2,
+        "mdd_pct": 36.77,
+        "calmar": 0.93,
+        "max_underwater_days": 772.0,
+        "corr_btc": -0.004,
+        "beta_btc": -0.002
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 43.68,
+        "cagr_pct": 19.87,
+        "sharpe": 0.823,
+        "sortino": 1.188,
+        "ann_vol_pct": 26.2,
+        "mdd_pct": 25.02,
+        "calmar": 0.79,
+        "max_underwater_days": 245.0,
+        "corr_btc": -0.021,
+        "beta_btc": -0.012
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -2.28,
+        "cagr_pct": -15.2,
+        "sharpe": -0.657,
+        "sortino": -0.907,
+        "ann_vol_pct": 21.57,
+        "mdd_pct": 6.47,
+        "calmar": -2.35,
+        "max_underwater_days": 40.7,
+        "corr_btc": -0.015,
+        "beta_btc": -0.005
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 172.02,
+          "sharpe": 2.864,
+          "mdd_pct": 26.45
+        },
+        "2022_Bear_64pct": {
+          "return_pct": 20.43,
+          "sharpe": 0.776,
+          "mdd_pct": 17.77
+        },
+        "2023_Bull": {
+          "return_pct": 8.83,
+          "sharpe": 0.469,
+          "mdd_pct": 35.81
+        },
+        "2024_Bull": {
+          "return_pct": 13.64,
+          "sharpe": 0.568,
+          "mdd_pct": 25.51
+        },
+        "2025_Chop": {
+          "return_pct": 37.41,
+          "sharpe": 1.333,
+          "mdd_pct": 15.76
+        },
+        "2026_Jan_Oct": {
+          "return_pct": -7.52,
+          "sharpe": -0.344,
+          "mdd_pct": 25.02
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -2.33,
+          "sharpe": -0.674,
+          "mdd_pct": 6.47
+        }
+      }
+    },
+    "PORTFOLIO_50_BTC_50_XS1X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 540.21,
+        "cagr_pct": 39.4,
+        "sharpe": 1.957,
+        "sortino": 3.107,
+        "ann_vol_pct": 17.78,
+        "mdd_pct": 15.79,
+        "calmar": 2.5,
+        "max_underwater_days": 359.2,
+        "corr_btc": 0.046,
+        "beta_btc": 0.015
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 61.12,
+        "cagr_pct": 26.93,
+        "sharpe": 1.793,
+        "sortino": 2.796,
+        "ann_vol_pct": 13.83,
+        "mdd_pct": 9.25,
+        "calmar": 2.91,
+        "max_underwater_days": 244.0,
+        "corr_btc": 0.056,
+        "beta_btc": 0.018
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -1.35,
+        "cagr_pct": -9.26,
+        "sharpe": -0.88,
+        "sortino": -1.146,
+        "ann_vol_pct": 10.43,
+        "mdd_pct": 3.74,
+        "calmar": -2.47,
+        "max_underwater_days": 22.2,
+        "corr_btc": 0.086,
+        "beta_btc": 0.013
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 126.66,
+          "sharpe": 3.86,
+          "mdd_pct": 11.14
+        },
+        "2022_Bear_64pct": {
+          "return_pct": 3.56,
+          "sharpe": 0.313,
+          "mdd_pct": 12.51
+        },
+        "2023_Bull": {
+          "return_pct": 38.25,
+          "sharpe": 2.208,
+          "mdd_pct": 9.98
+        },
+        "2024_Bull": {
+          "return_pct": 39.9,
+          "sharpe": 1.873,
+          "mdd_pct": 15.79
+        },
+        "2025_Chop": {
+          "return_pct": 24.92,
+          "sharpe": 1.839,
+          "mdd_pct": 8.9
+        },
+        "2026_Jan_Oct": {
+          "return_pct": 12.9,
+          "sharpe": 1.106,
+          "mdd_pct": 9.25
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -1.36,
+          "sharpe": -0.886,
+          "mdd_pct": 3.74
+        }
+      }
+    },
+    "PORTFOLIO_50_BTC_50_XS2X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 877.74,
+        "cagr_pct": 50.37,
+        "sharpe": 1.93,
+        "sortino": 3.039,
+        "ann_vol_pct": 22.44,
+        "mdd_pct": 19.3,
+        "calmar": 2.61,
+        "max_underwater_days": 361.0,
+        "corr_btc": 0.035,
+        "beta_btc": 0.015
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 78.25,
+        "cagr_pct": 33.51,
+        "sharpe": 1.697,
+        "sortino": 2.595,
+        "ann_vol_pct": 17.98,
+        "mdd_pct": 14.15,
+        "calmar": 2.37,
+        "max_underwater_days": 245.0,
+        "corr_btc": 0.035,
+        "beta_btc": 0.014
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -2.01,
+        "cagr_pct": -13.53,
+        "sharpe": -0.936,
+        "sortino": -1.266,
+        "ann_vol_pct": 14.42,
+        "mdd_pct": 4.75,
+        "calmar": -2.85,
+        "max_underwater_days": 22.2,
+        "corr_btc": 0.063,
+        "beta_btc": 0.013
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 190.89,
+          "sharpe": 4.028,
+          "mdd_pct": 16.26
+        },
+        "2022_Bear_64pct": {
+          "return_pct": 8.58,
+          "sharpe": 0.523,
+          "mdd_pct": 14.56
+        },
+        "2023_Bull": {
+          "return_pct": 41.65,
+          "sharpe": 1.951,
+          "mdd_pct": 15.63
+        },
+        "2024_Bull": {
+          "return_pct": 44.57,
+          "sharpe": 1.702,
+          "mdd_pct": 19.3
+        },
+        "2025_Chop": {
+          "return_pct": 36.54,
+          "sharpe": 1.913,
+          "mdd_pct": 11.02
+        },
+        "2026_Jan_Oct": {
+          "return_pct": 10.74,
+          "sharpe": 0.814,
+          "mdd_pct": 14.15
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -2.03,
+          "sharpe": -0.947,
+          "mdd_pct": 4.75
+        }
+      }
+    },
+    "PORTFOLIO_60_BTC_40_XS2X": {
+      "5_57y": {
+        "n_bars_4h": 12240,
+        "years": 5.59,
+        "return_pct": 976.73,
+        "cagr_pct": 52.99,
+        "sharpe": 1.971,
+        "sortino": 3.123,
+        "ann_vol_pct": 22.9,
+        "mdd_pct": 19.95,
+        "calmar": 2.66,
+        "max_underwater_days": 359.2,
+        "corr_btc": 0.042,
+        "beta_btc": 0.018
+      },
+      "2_00y": {
+        "n_bars_4h": 4380,
+        "years": 2.0,
+        "return_pct": 84.74,
+        "cagr_pct": 35.92,
+        "sharpe": 1.793,
+        "sortino": 2.783,
+        "ann_vol_pct": 18.02,
+        "mdd_pct": 12.45,
+        "calmar": 2.88,
+        "max_underwater_days": 244.0,
+        "corr_btc": 0.048,
+        "beta_btc": 0.02
+      },
+      "nov_dec": {
+        "n_bars_4h": 306,
+        "years": 0.14,
+        "return_pct": -1.98,
+        "cagr_pct": -13.36,
+        "sharpe": -0.957,
+        "sortino": -1.267,
+        "ann_vol_pct": 13.96,
+        "mdd_pct": 4.87,
+        "calmar": -2.74,
+        "max_underwater_days": 22.2,
+        "corr_btc": 0.082,
+        "beta_btc": 0.017
+      },
+      "yearly": {
+        "2021_Apr_Dec": {
+          "return_pct": 191.55,
+          "sharpe": 3.965,
+          "mdd_pct": 15.3
+        },
+        "2022_Bear_64pct": {
+          "return_pct": 5.86,
+          "sharpe": 0.393,
+          "mdd_pct": 15.72
+        },
+        "2023_Bull": {
+          "return_pct": 48.76,
+          "sharpe": 2.14,
+          "mdd_pct": 13.82
+        },
+        "2024_Bull": {
+          "return_pct": 50.77,
+          "sharpe": 1.822,
+          "mdd_pct": 19.95
+        },
+        "2025_Chop": {
+          "return_pct": 35.91,
+          "sharpe": 1.932,
+          "mdd_pct": 10.96
+        },
+        "2026_Jan_Oct": {
+          "return_pct": 14.48,
+          "sharpe": 1.002,
+          "mdd_pct": 12.45
+        },
+        "2026_Nov_Dec_Crash": {
+          "return_pct": -2.0,
+          "sharpe": -0.965,
+          "mdd_pct": 4.87
+        }
+      }
+    }
+  }
+}
