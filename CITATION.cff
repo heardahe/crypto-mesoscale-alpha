@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Crypto Mesoscale Alpha: Point-in-Time Convex MPC & 14-Perpetual Market-Neutral Framework"
+message: "If you use this framework, empirical benchmarks, or statistical audit utilities in your research, please cite this repository."
+type: software
+authors:
+  - alias: "heardahe"
+repository-code: "https://github.com/heardahe/crypto-mesoscale-alpha"
+url: "https://github.com/heardahe/crypto-mesoscale-alpha"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - quantitative-finance
+  - algorithmic-trading
+  - cryptocurrency
+  - perpetual-futures
+  - binance
+  - market-neutral
+  - statistical-arbitrage
+  - convex-optimization
+  - model-predictive-control
+  - path-signatures
+  - backtesting
+  - deflated-sharpe-ratio
+  - purged-cscv
+  - probability-of-backtest-overfitting
