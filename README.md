@@ -18,6 +18,7 @@
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [Quick Start & Reproducibility](#quick-start)
 - [Companion Literature Knowledge Base](#companion-literature-knowledge-base)
+- [Literature Claim vs. Recalculated Reality Audit (`ρ = -0.586`)](#literature-claim-vs-recalculated-reality-audit)
 
 ---
 
@@ -158,7 +159,24 @@ python scripts/run_xs_backtest.py --panel data/multi_asset/panel_1h_14coins.parq
 
 The mathematical foundations behind `MesoSig-MPC`, `CausalJumpModel`, `Boyd Convex MPC`, `Purged CSCV (PBO)`, and `Deflated Sharpe Ratio (DSR)` are cataloged and comparatively benchmarked in our companion repository:
 
-- **[`awesome-quant-crypto-papers`](https://github.com/heardahe/awesome-quant-crypto-papers)** — 155 curated academic papers & open-source frameworks across Quantitative Finance, Crypto Perpetuals, LOB Microstructure, Time-Series Foundation Models, Multi-Agent LLMs, and Quantum Finance, complete with **author-reported Sharpe / Return / MDD / Fee comparative analytics** and an interactive explorer.
+- **[`awesome-quant-crypto-papers`](https://github.com/heardahe/awesome-quant-crypto-papers)** — 155 curated academic papers & open-source frameworks across Quantitative Finance, Crypto Perpetuals, LOB Microstructure, Time-Series Foundation Models, Multi-Agent LLMs, and Quantum Finance, complete with **author-reported Sharpe / Return / MDD / Fee comparative analytics**, a **Hype vs. Rigor (Stars & Citations) audit**, and an interactive web explorer.
+
+## Literature Claim vs. Recalculated Reality Audit
+
+Across 9 paired academic paradigms adapted and recalculated on real `2020–2026` Binance USDT-M data under `BINANCE_VIP0_REALISTIC` fees and zero look-ahead, **paper-claimed Sharpe exhibits a negative rank correlation (`Spearman ρ = -0.586`) with real-friction recalculated Sharpe** (*The Execution Inversion*):
+
+| Literature Paradigm (Popularity) | Paper-Claimed Sharpe / Return | Our Recalculated VIP0 Reality (`2020–2026`) | Sharpe Gap | Verdict |
+| :--- | :---: | :---: | :---: | :--- |
+| **Perp Funding Carry — Fast `1h`** (*He et al. / BIS*, `100+ Cit.`) | `SR 3.27` net (`11.65` zero-fee) | **`SR -1.35`** (`-83.9%`, `315.6%` fees) | `-4.62` | Falsified (Turnover Collapse) |
+| **Perp Carry + Mom — Smoothed `4h` Swing** (*`XS-CarryMom-MN`*) | `SR 3.27` net (`+12.6%` Ann.) | **`SR +1.08`** (`+143.1%`, `MDD 20.6%`, `2Y PBO 24.7%`) | `-2.19` | Confirmed (Realistic Haircut) |
+| **Financial TSFM & iTransformer** (*Kronos `47.6k ★` / iTrans.*) | `IR 1.65` (`+20.8%` AER) | **`SR -0.81`** (`-17.3%` centered `2Y` Dual-Core) | `-2.46` | Falsified (Uncentered Bull Beta) |
+| **Deep Momentum / Mom. Transformer / CPD** (*Lim'19 / Wood'21*) | `SR 2.62` (`0 bps` → `0.44@2bps`) | **`SR +0.39`** (`+3.25%` LMM Turning-Point, Hostile `-1.0%`) | `-2.23` | Falsified (Win-Rate Paradox) |
+| **Tabular Cross-Sectional GBDT/ML** (*Gu-Kelly-Xiu `4k Cit.` / LightGBM*) | `SR 1.35` VW gross (`+27.1%`) | **`SR -0.04`** (`-3.8%`, `MDD 22.1%` on 14-coin panel) | `-1.39` | Falsified (Small-Panel Overfit) |
+| **Hourly BTC ML + Cost Filter** (*Bysik & Ślepaczuk, 2026*) | `SR 1.09` (`+65.4%`, `MDD 67.4%`) | **`SR +0.86`** VIP / **`+1.38`** Retail (`MDD 14.0–29.7%`) | `-0.23` | Confirmed / Replicated |
+| **Online Statistical Jump Model** (*Shu, Yu & Mulvey, 2024*) | `SR 0.68` (`+11.2%`, `MDD 26.6%`) | **`SR +1.47`** (`+664.2%`, `2022 +0.4%`, `2026 +42.3%`) | `+0.79` | Confirmed / Outperformed |
+| **Convex Boyd MPC + Path Signatures** (*Gârleanu'13 / Boyd'17 / Futter'23*) | `SR 0.54` Net Futures (`1.6k Cit.`) | **`SR +1.68`** (`+1,323.8%`, `CAGR +60.8%`, `DSR 0.951`) | `+1.14` | Confirmed / Outperformed |
+
+👉 See full 7-chart analysis, **Popularity (Stars & Citations) vs. Claimed Sharpe / MDD / Fee Rigor** correlations (`Citations vs MDD r = +0.862, p = 0.003`), and machine-readable CSV/JSON audit tables in **[`awesome-quant-crypto-papers/docs/COMPARATIVE_LITERATURE_ANALYTICS.md`](https://github.com/heardahe/awesome-quant-crypto-papers/blob/main/docs/COMPARATIVE_LITERATURE_ANALYTICS.md)**.
 
 ---
 
